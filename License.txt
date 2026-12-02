@@ -1,0 +1,22 @@
+Chroma Launchpad Free-Use License
+
+Warning: Chroma Launchpad does not read the settings stored on your pedal.
+The bank names and settings shown in Launchpad come from records on your computer. Exporting all settings backs up those records only. Writing to a pedal slot replaces its sound. Launchpad cannot recover an overwritten preset that existed only on the pedal.
+
+Free use and sharing
+Michael O’Neal grants you a nonexclusive license to install and use Chroma Launchpad free of charge, including for lessons, paid performances and commercial recordings. You may share the original, unmodified distribution at no charge with its notices and these terms intact. You retain your rights in the music and recordings you make with Launchpad.
+
+Ownership and credits
+© 2026 Michael O’Neal for his original contributions. Except for the permissions granted above, Michael O’Neal reserves the rights he holds in his original, copyrightable contributions. Chroma Console is a product of Hologram Electronics. Third-party names and materials belong to their respective owners.
+
+Protect your patches and data
+Importing all settings can replace the Launchpad collection on your computer. Writing a preset or a full bank collection can overwrite presets on your pedal. Before those operations, export a separate Launchpad backup, verify the destination, and keep an independent record of any pedal-only settings you need. A Launchpad backup contains the information available on that computer.
+
+NO WARRANTY
+To the fullest extent permitted by applicable law, Michael O’Neal supplies Launchpad “as is” and disclaims all warranties, express or implied, including merchantability, fitness for a particular purpose and noninfringement. He does not warrant compatibility, uninterrupted or error-free operation, or that installation, use, backup or restoration will preserve or recover your files, settings or presets.
+
+LIMITATION OF LIABILITY
+To the fullest extent permitted by applicable law, Michael O’Neal will not be liable for lost, overwritten or corrupted data or presets, equipment damage, loss of use or profits, or incidental, indirect, special or consequential damages arising from installation, use or inability to use Launchpad. This applies to claims in contract, tort (including ordinary negligence) or otherwise, even if he was advised that such loss was possible.
+
+Rights preserved by law
+These terms preserve all rights and remedies that applicable law makes nonwaivable. The exclusions and limitations above do not apply to fraud, willful misconduct or gross negligence, or to any liability that applicable law prohibits excluding or limiting.

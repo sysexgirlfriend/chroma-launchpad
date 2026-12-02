@@ -1,0 +1,22 @@
+name: Report a problem
+description: Help us reproduce an editor, connection or preset issue.
+body:
+  - type: markdown
+    attributes:
+      value: Reports are public. Remove personal details and keep backups and session files private.
+  - type: input
+    id: setup
+    attributes:
+      label: Operating system, Launchpad version and edition
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Pedal firmware, DAW and plug-in format if applicable
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do, what happened, and what did you expect?
+    validations:
+      required: true
