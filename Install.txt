@@ -1,7 +1,7 @@
 Preview documentation. Public downloads are pending.
 
 CHROMA LAUNCHPAD   /   INSTALLATION & FIRST SOUND
-Mac 107 · AU and VST3 1.1.23 · Windows Preview 15
+Mac 108 · AU and VST3 1.1.23 · Windows Preview 15
 
 Chroma Launchpad is a free, independent USB MIDI editor for Hologram Electronics’ Chroma Console. It is unaffiliated with Hologram Electronics. The pedal processes audio. The Mac plug-ins pass audio through and recall control settings. Without a pedal, browse guides to approximate sounds with other effects.
 
@@ -17,12 +17,12 @@ MAC   /   APPLE SILICON · macOS 13 OR LATER
 Use a native Apple silicon host. Intel Macs and Intel-only hosts are unsupported in this build.
 
 Installer
-1. Open Chroma-Launchpad-Mac-107.pkg. Select the app and/or Additional Settings. The latter installs 74 importable sounds. This installer may require administrator approval.
+1. Open Chroma-Launchpad-Mac-108.pkg. Select the app and/or Additional Settings. The latter installs 74 importable sounds. This installer may require administrator approval.
 2. For a DAW, open Chroma-Launchpad-Mac-Plugins-1.1.23.pkg separately. Select Audio Unit for Logic or an AU host, VST3 for a VST3 host, or both. Installation is for the current user.
 3. Open the app from Applications → SysEx GirlFriend. For plug-ins, restart the DAW, rescan if needed and select SysEx GirlFriend → Chroma Launchpad.
 
 Manual installation
-1. Extract Chroma-Launchpad-Mac-107-Manual.zip in Finder. Copy each complete bundle without opening it. Create missing folders. Replace only an older copy of the same bundle.
+1. Extract Chroma-Launchpad-Mac-108-Manual.zip in Finder. Copy each complete bundle without opening it. Create missing folders. Replace only an older copy of the same bundle.
 2. Copy Chroma Launchpad.app to /Applications/SysEx GirlFriend/.
 3. In Finder press Shift-Command-G and paste the appropriate folder path.
    ChromaLaunchpad.component   ~/Library/Audio/Plug-Ins/Components/
