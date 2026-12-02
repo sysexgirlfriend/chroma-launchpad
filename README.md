@@ -1,6 +1,6 @@
 # Chroma Launchpad
 
-Save and recall Chroma Console settings on a computer, or browse sound guides when the pedal is unavailable. Chroma Launchpad is a free, independent MIDI editor by SysEx GirlFriend. It is unaffiliated with Hologram Electronics.
+Save and recall Chroma Console settings on a computer, or browse sound guides when the pedal is unavailable. Chroma Launchpad is a free, independent MIDI editor by Sys-Ex Girlfriend. It is unaffiliated with Hologram Electronics.
 
 **Public downloads are pending hardware listening tests and publisher signing.** When available, installers and checksums will appear under [Releases](https://github.com/sysexgirlfriend/chroma-launchpad/releases). This repository contains documentation and support materials.
 
