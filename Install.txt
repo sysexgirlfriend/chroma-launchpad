@@ -1,7 +1,7 @@
 Preview documentation. Public downloads are pending.
 
 CHROMA LAUNCHPAD   /   INSTALLATION & FIRST SOUND
-Mac 108 · AU and VST3 1.1.23 · Windows Preview 15
+Mac 109 · AU and VST3 1.1.24 · Windows Preview 16
 
 Chroma Launchpad is a free, independent USB MIDI editor for Hologram Electronics’ Chroma Console. It is unaffiliated with Hologram Electronics. The pedal processes audio. The Mac plug-ins pass audio through and recall control settings. Without a pedal, browse guides to approximate sounds with other effects.
 
@@ -17,29 +17,29 @@ MAC   /   APPLE SILICON · macOS 13 OR LATER
 Use a native Apple silicon host. Intel Macs and Intel-only hosts are unsupported in this build.
 
 Installer
-1. Open Chroma-Launchpad-Mac-108.pkg. Select the app and/or Additional Settings. The latter installs 74 importable sounds. This installer may require administrator approval.
-2. For a DAW, open Chroma-Launchpad-Mac-Plugins-1.1.23.pkg separately. Select Audio Unit for Logic or an AU host, VST3 for a VST3 host, or both. Installation is for the current user.
-3. Open the app from Applications → SysEx GirlFriend. For plug-ins, restart the DAW, rescan if needed and select SysEx GirlFriend → Chroma Launchpad.
+1. Open Chroma-Launchpad-Mac-109.pkg. Select the app and/or Additional Settings. The latter installs 74 importable sounds. This installer may require administrator approval.
+2. For a DAW, open Chroma-Launchpad-Mac-Plugins-1.1.24.pkg separately. Select Audio Unit for Logic or an AU host, VST3 for a VST3 host, or both. Installation is for the current user.
+3. Open the app from Applications → Sys-Ex Girlfriend. For plug-ins, restart the DAW, rescan if needed and select Sys-Ex Girlfriend → Chroma Launchpad.
 
 Manual installation
-1. Extract Chroma-Launchpad-Mac-108-Manual.zip in Finder. Copy each complete bundle without opening it. Create missing folders. Replace only an older copy of the same bundle.
-2. Copy Chroma Launchpad.app to /Applications/SysEx GirlFriend/.
+1. Extract Chroma-Launchpad-Mac-109-Manual.zip in Finder. Copy each complete bundle without opening it. Create missing folders. Replace only an older copy of the same bundle.
+2. Copy Chroma Launchpad.app to /Applications/Sys-Ex Girlfriend/.
 3. In Finder press Shift-Command-G and paste the appropriate folder path.
    ChromaLaunchpad.component   ~/Library/Audio/Plug-Ins/Components/
    ChromaLaunchpad.vst3        ~/Library/Audio/Plug-Ins/VST3/
-4. For importable extras, extract Chroma-Launchpad-154-Presets.zip anywhere and import individual .chroma.json files. You can also copy missing files from Extra Presets to the matching folders under Documents/SysEx GirlFriend/Chroma Launchpad/Included Presets/Extra Presets. Keep existing personal edits.
+4. For importable extras, extract Chroma-Launchpad-154-Presets.zip anywhere and import individual .chroma.json files. You can also copy missing files from Extra Presets to the matching folders under Documents/Sys-Ex Girlfriend/Chroma Launchpad/Included Presets/Extra Presets. Keep existing personal edits.
 5. Restart the DAW. If two copies appear, check the corresponding /Library/Audio/Plug-Ins folders for an older system-wide installation. Back it up before removing it.
 
 WINDOWS   /   STANDALONE PREVIEW · WINDOWS 10 OR 11
 Use a current Eclipse Temurin 21 runtime from https://adoptium.net/temurin/releases/ and enable PATH. The launcher also offers an optional Windows Package Manager installation if it cannot find Java. This preview has no Windows DAW plug-in and does not write presets to the pedal.
 
 Installer
-1. Run Chroma-Launchpad-Windows-Preview-15-Setup.exe. Install for the current user.
+1. Run Chroma-Launchpad-Windows-Preview-16-Setup.exe. Install for the current user.
 2. Open Check Chroma Launchpad from Start. Read the final test result. Then open Chroma Launchpad from Start.
 
 Manual installation
-1. Extract All from Chroma-Launchpad-Windows-Preview-15-Portable.zip to a writable folder.
-2. Inside SysEx GirlFriend → Chroma Launchpad Windows, keep the JAR, lib folder, launchers and notices together. Run Check Chroma Launchpad.cmd, then Start Chroma Launchpad.cmd. The portable package still stores personal settings outside its program folder.
+1. Extract All from Chroma-Launchpad-Windows-Preview-16-Portable.zip to a writable folder.
+2. Inside Sys-Ex Girlfriend → Chroma Launchpad Windows, keep the JAR, lib folder, launchers and notices together. Run Check Chroma Launchpad.cmd, then Start Chroma Launchpad.cmd. The portable package still stores personal settings outside its program folder.
 
 USB AND MIDI PORTS
 Mac — Connect the powered pedal directly to your Mac with a USB data cable. Any working data-capable USB socket is fine. The app and AU/VST3 detect Chroma Console automatically. Match the MIDI channel in Connection. A generic MIDI interface alone is unsupported for live editing. An audio interface can still carry the pedal’s audio.
@@ -57,7 +57,7 @@ To load a file, choose File → Import → Current patch → Included Presets. C
 Personal records can override bank references. To hear A11 Backbeat Crunch, B17 Northern Lights, C07 Ripple Echo or C12 Velvet Bend, import the named file from Original Banks. Dub Lantern is under Extra Presets → Launchpad Originals. Older files can remain on an upgraded computer. Installation leaves your records and pedal alone.
 
 REMOVAL
-Close the editor and DAW. On Mac, move only the installed bundles listed above to Trash. Optional shared extras live in /Library/Application Support/SysEx GirlFriend/Chroma Launchpad/Additional Settings. Leave personal Documents and user Library settings intact. On Windows, use Settings → Apps to uninstall, or remove only the extracted portable program folder. Keep Documents and local application data for future use.
+Close the editor and DAW. On Mac, move only the installed bundles listed above to Trash. Optional shared extras live in /Library/Application Support/Sys-Ex Girlfriend/Chroma Launchpad/Additional Settings. Leave personal Documents and user Library settings intact. On Windows, use Settings → Apps to uninstall, or remove only the extracted portable program folder. Keep Documents and local application data for future use.
 
 SUPPORT
 Report your OS, app version, DAW and format, pedal firmware and steps to reproduce to sysexgirlfriend@gmail.com. Remove personal paths and names from screenshots or logs. See the included free-use license and third-party notices.
